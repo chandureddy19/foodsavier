@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">foodsavier</string>
+    <string name="about_us">I G V chendra nihith presenting app "FOODSAVIER", which is useful for a people who suffer from hunger here we ar eproviding a platform for whom whey are willing to donate their unused food to society</string>
+
+    <string name="about">About Us</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="login_in">Login in</string>
+    <string name="new_to_foodsavier">New to Foodsavier</string>
+    <string name="sign_up">Sign up</string>
+    <string name="thanks">Your act of kindness through food donation is a ray of hope for the hungry. Thank you for being a part of this meaningful journey.</string>
+</resources>
